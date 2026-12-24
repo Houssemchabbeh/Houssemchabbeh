@@ -22,7 +22,7 @@
   "certs": [
     ["RHCSA", "RHCE (Linux)", "RHCE (Ansible)"],
     ["RH Ansible Adv. SysAdmin", "RH Cloud-native Dev"],
-    ["AWS SAA", "AWS DVA", "PCAP"]
+    ["CKA", "AWS SAA", "AWS DVA", "PCAP"]
   ],
 
   "projects": [

@@ -17,23 +17,21 @@
 
 <h3><code>houssem@github ~ $ whoami</code></h3>
 
-<table>
-<tr>
-<td valign="top"><img src="./houssem-ascii.svg" width="370" alt="Houssem Ben Chabbeh — ASCII portrait" /></td>
-<td valign="top"><img src="./info-card.svg" width="490" alt="Houssem Ben Chabbeh — experience, stack, highlights" /></td>
-</tr>
-</table>
+<!-- inline images, not a table: they sit side by side on desktop and stack at
+     full width on phones, where a table would shrink both -->
+<img align="top" src="./houssem-ascii.svg" width="360" alt="Houssem Ben Chabbeh — ASCII portrait" />
+<img align="top" src="./info-card.svg" width="470" alt="Houssem Ben Chabbeh — experience, stack, highlights" />
 
 <br>
 <br>
 
 <h3><code>houssem@github ~ $ ./links.sh</code></h3>
 
-<p><b>Cloud &amp; DevOps Engineer · Automation-First · 8× Certified</b></p>
+<p><b>Cloud &amp; DevOps Engineer · Automation-First · 9× Certified</b></p>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-houssemchabbeh.github.io-0d1117?style=for-the-badge&logo=githubpages&logoColor=white)](https://houssemchabbeh.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-houssem--ben--chabbeh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/houssem-ben-chabbeh-22bb02319/)
-[![Credly](https://img.shields.io/badge/Credly-8_active_certs-ee6123?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/users/houssem-ben-chabbeh)
+[![Credly](https://img.shields.io/badge/Credly-9_active_certs-ee6123?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/users/houssem-ben-chabbeh)
 [![Email](https://img.shields.io/badge/Email-houssemchabbeh33@gmail.com-3fb950?style=for-the-badge&logo=gmail&logoColor=white)](mailto:houssemchabbeh33@gmail.com)
 
 <br>
